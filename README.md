@@ -2,11 +2,11 @@
 
 > 自动抓取并归档 Bing 每日壁纸
 
-## 今日壁纸 (2026-11-28)
+## 今日壁纸 (2026-11-29)
 
-![Wallpaper](https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg&w=1024)
+![Wallpaper](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg&w=1024)
 
-捷克布拉格老城区与伏尔塔瓦河 (© Lara_Uhryn/Getty Images)
+俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images)
 
 ---
 
