@@ -2,11 +2,11 @@
 
 > 自动抓取并归档 Bing 每日壁纸
 
-## 今日壁纸 (2026-11-30)
+## 今日壁纸 (2026-12-01)
 
-![Wallpaper](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg&w=1024)
+![Wallpaper](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg&w=1024)
 
-奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)
+帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library)
 
 ---
 
@@ -23,6 +23,7 @@
   - [2026-08](public/wallpapers/2026/2026-08.md)
   - [2026-10](public/wallpapers/2026/2026-10.md)
   - [2026-11](public/wallpapers/2026/2026-11.md)
+  - [2026-12](public/wallpapers/2026/2026-12.md)
 - 2025
   - [2025-02](public/wallpapers/2025/2025-02.md)
   - [2025-03](public/wallpapers/2025/2025-03.md)
