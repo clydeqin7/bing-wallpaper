@@ -2,11 +2,11 @@
 
 > 自动抓取并归档 Bing 每日壁纸
 
-## 今日壁纸 (2026-12-01)
+## 今日壁纸 (2026-12-02)
 
-![Wallpaper](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg&w=1024)
+![Wallpaper](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg&w=1024)
 
-帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library)
+瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)
 
 ---
 
