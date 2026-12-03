@@ -2,11 +2,11 @@
 
 > 自动抓取并归档 Bing 每日壁纸
 
-## 今日壁纸 (2026-12-02)
+## 今日壁纸 (2026-12-04)
 
-![Wallpaper](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg&w=1024)
+![Wallpaper](https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg&w=1024)
 
-瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)
+雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)
 
 ---
 
