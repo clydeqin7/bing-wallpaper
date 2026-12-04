@@ -2,11 +2,11 @@
 
 > 自动抓取并归档 Bing 每日壁纸
 
-## 今日壁纸 (2026-12-04)
+## 今日壁纸 (2026-12-05)
 
-![Wallpaper](https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg&w=1024)
+![Wallpaper](https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg&w=1024)
 
-雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)
+鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)
 
 ---
 
