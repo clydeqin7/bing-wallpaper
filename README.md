@@ -2,11 +2,11 @@
 
 > 自动抓取并归档 Bing 每日壁纸
 
-## 今日壁纸 (2026-12-06)
+## 今日壁纸 (2026-12-07)
 
-![Wallpaper](https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg&w=1024)
+![Wallpaper](https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg&w=1024)
 
-俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)
+喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)
 
 ---
 
