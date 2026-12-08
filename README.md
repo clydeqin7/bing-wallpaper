@@ -2,11 +2,11 @@
 
 > 自动抓取并归档 Bing 每日壁纸
 
-## 今日壁纸 (2026-12-07)
+## 今日壁纸 (2026-12-08)
 
-![Wallpaper](https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg&w=1024)
+![Wallpaper](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg&w=1024)
 
-喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)
+北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)
 
 ---
 
