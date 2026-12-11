@@ -2,11 +2,11 @@
 
 > 自动抓取并归档 Bing 每日壁纸
 
-## 今日壁纸 (2026-12-10)
+## 今日壁纸 (2026-12-11)
 
-![Wallpaper](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg&w=1024)
+![Wallpaper](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg&w=1024)
 
-黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)
+喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)
 
 ---
 
