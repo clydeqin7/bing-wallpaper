@@ -2,11 +2,11 @@
 
 > 自动抓取并归档 Bing 每日壁纸
 
-## 今日壁纸 (2026-12-12)
+## 今日壁纸 (2026-12-13)
 
-![Wallpaper](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg&w=1024)
+![Wallpaper](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg&w=1024)
 
-一品红植株 (© egiadone/Getty Images)
+夕阳下的冰岛马 (© Jude Limage/Getty Images)
 
 ---
 
