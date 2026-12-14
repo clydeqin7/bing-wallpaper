@@ -2,11 +2,11 @@
 
 > 自动抓取并归档 Bing 每日壁纸
 
-## 今日壁纸 (2026-12-13)
+## 今日壁纸 (2026-12-14)
 
-![Wallpaper](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg&w=1024)
+![Wallpaper](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg&w=1024)
 
-夕阳下的冰岛马 (© Jude Limage/Getty Images)
+暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)
 
 ---
 
