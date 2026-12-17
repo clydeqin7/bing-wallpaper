@@ -2,11 +2,11 @@
 
 > 自动抓取并归档 Bing 每日壁纸
 
-## 今日壁纸 (2026-12-17)
+## 今日壁纸 (2026-12-18)
 
-![Wallpaper](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg&w=1024)
+![Wallpaper](https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg&w=1024)
 
-第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus)
+韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)
 
 ---
 
