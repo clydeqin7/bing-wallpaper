@@ -2,11 +2,11 @@
 
 > 自动抓取并归档 Bing 每日壁纸
 
-## 今日壁纸 (2026-12-20)
+## 今日壁纸 (2026-12-21)
 
-![Wallpaper](https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg&w=1024)
+![Wallpaper](https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg&w=1024)
 
-哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)
+梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)
 
 ---
 
