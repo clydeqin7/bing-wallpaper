@@ -2,11 +2,11 @@
 
 > 自动抓取并归档 Bing 每日壁纸
 
-## 今日壁纸 (2026-12-21)
+## 今日壁纸 (2026-12-22)
 
-![Wallpaper](https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg&w=1024)
+![Wallpaper](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg&w=1024)
 
-梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)
+七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)
 
 ---
 
