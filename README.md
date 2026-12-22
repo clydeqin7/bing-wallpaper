@@ -2,11 +2,11 @@
 
 > 自动抓取并归档 Bing 每日壁纸
 
-## 今日壁纸 (2026-12-22)
+## 今日壁纸 (2026-12-23)
 
-![Wallpaper](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg&w=1024)
+![Wallpaper](https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg&w=1024)
 
-七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)
+穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)
 
 ---
 
