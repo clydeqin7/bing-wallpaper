@@ -2,11 +2,11 @@
 
 > 自动抓取并归档 Bing 每日壁纸
 
-## 今日壁纸 (2026-12-23)
+## 今日壁纸 (2026-12-24)
 
-![Wallpaper](https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg&w=1024)
+![Wallpaper](https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg&w=1024)
 
-穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)
+圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images)
 
 ---
 
