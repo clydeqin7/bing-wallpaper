@@ -2,11 +2,11 @@
 
 > 自动抓取并归档 Bing 每日壁纸
 
-## 今日壁纸 (2026-12-24)
+## 今日壁纸 (2026-12-25)
 
-![Wallpaper](https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg&w=1024)
+![Wallpaper](https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg&w=1024)
 
-圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images)
+冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)
 
 ---
 
