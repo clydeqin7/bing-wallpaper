@@ -2,11 +2,11 @@
 
 > 自动抓取并归档 Bing 每日壁纸
 
-## 今日壁纸 (2026-12-25)
+## 今日壁纸 (2026-12-26)
 
-![Wallpaper](https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg&w=1024)
+![Wallpaper](https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg&w=1024)
 
-冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)
+峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images)
 
 ---
 
