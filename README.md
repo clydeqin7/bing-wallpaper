@@ -2,11 +2,11 @@
 
 > 自动抓取并归档 Bing 每日壁纸
 
-## 今日壁纸 (2026-12-26)
+## 今日壁纸 (2026-12-27)
 
-![Wallpaper](https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg&w=1024)
+![Wallpaper](https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg&w=1024)
 
-峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images)
+北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)
 
 ---
 
