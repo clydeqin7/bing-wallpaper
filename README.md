@@ -2,11 +2,11 @@
 
 > 自动抓取并归档 Bing 每日壁纸
 
-## 今日壁纸 (2026-12-28)
+## 今日壁纸 (2026-12-29)
 
-![Wallpaper](https://cn.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg&w=1024)
+![Wallpaper](https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg&w=1024)
 
-萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock)
+巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)
 
 ---
 
