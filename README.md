@@ -2,11 +2,11 @@
 
 > 自动抓取并归档 Bing 每日壁纸
 
-## 今日壁纸 (2026-12-29)
+## 今日壁纸 (2026-12-30)
 
-![Wallpaper](https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg&w=1024)
+![Wallpaper](https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg&w=1024)
 
-巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)
+卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)
 
 ---
 
