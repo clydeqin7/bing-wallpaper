@@ -2,16 +2,18 @@
 
 > 自动抓取并归档 Bing 每日壁纸
 
-## 今日壁纸 (2026-12-31)
+## 今日壁纸 (2027-01-01)
 
-![Wallpaper](https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg&w=1024)
+![Wallpaper](https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg&w=1024)
 
-跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)
+在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)
 
 ---
 
 ## 年度归档
 
+- 2027
+  - [2027-01](public/wallpapers/2027/2027-01.md)
 - 2026
   - [2026-01](public/wallpapers/2026/2026-01.md)
   - [2026-02](public/wallpapers/2026/2026-02.md)
