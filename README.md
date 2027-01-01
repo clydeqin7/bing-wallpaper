@@ -2,11 +2,11 @@
 
 > 自动抓取并归档 Bing 每日壁纸
 
-## 今日壁纸 (2027-01-01)
+## 今日壁纸 (2027-01-02)
 
-![Wallpaper](https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg&w=1024)
+![Wallpaper](https://cn.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_UHD.jpg&w=1024)
 
-在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)
+倒映在谢泽里湖群中的勃朗峰山群，夏慕尼，上萨瓦省，法国 (© Roberto Moiola/Getty Images)
 
 ---
 
